@@ -12,6 +12,8 @@ __pycache__/
 *.pyd
 .env
 .env.*
+.zip
+.json
 
 # Jupyter
 .ipynb_checkpoints/
