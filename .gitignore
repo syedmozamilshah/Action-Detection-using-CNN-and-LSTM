@@ -1,0 +1,43 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Modal package containing model weights - keep local only
+action_recognition_modal_package/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+
+e2e-tests-report.html
+
+# Logs
+*.log
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Ignore large model files if accidentally placed
+*.h5
+*.hdf5
